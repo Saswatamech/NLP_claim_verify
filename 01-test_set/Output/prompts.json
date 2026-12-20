@@ -1,0 +1,4 @@
+{
+  "bullets5": "Below is the transcript of a company's quarterly earnings call.\n\nSummarize the earnings call in exactly 5 bullet points, one sentence each.\n\n<transcript>\n{transcript}\n</transcript>",
+  "headlines3": "Below is the transcript of a company's quarterly earnings call.\n\nGive the top 3 headlines from this earnings call, one sentence each.\n\n<transcript>\n{transcript}\n</transcript>"
+}

@@ -1,0 +1,4 @@
+﻿group,n,agreements,disagreements,exact_agreement,cohens_kappa,binary_factual_agreement,binary_factual_kappa,human_supported,gpt_supported
+Labeler 1,50,42,8,0.84,0.406528,0.84,0.406528,41,43
+Labeler 2,50,39,11,0.78,0.48694,0.82,0.561404,32,41
+Combined,100,81,19,0.81,0.459306,0.83,0.505239,73,84
